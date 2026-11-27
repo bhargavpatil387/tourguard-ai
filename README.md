@@ -19,7 +19,7 @@ Offline mesh translation, SOS, and the Flutter mobile app are not included yet.
    npm install
    npm start
    ```
-5. Open http://localhost:3000
+5. Open :https://rad-cobbler-2237f8.netlify.app
 
 ## API
 
